@@ -99,19 +99,74 @@
             font-weight: bold;
         }
 
-        @media (max-width: 600px) {
-            body {
-                padding: 12px;
-            }
+        
+@media (max-width: 768px) {
 
-            section {
-                padding: 16px;
-            }
+    * {
+        box-sizing: border-box;
+    }
 
-            h1 {
-                font-size: 23px;
-            }
-        }
+    body {
+        padding: 5px;
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 20px;
+        margin: 10px 0 15px;
+    }
+
+    h2 {
+        font-size: 16px;
+        margin: 0 0 10px;
+        padding-bottom: 6px;
+    }
+
+    section {
+        padding: 8px;
+        margin-bottom: 10px;
+        border-radius: 6px;
+    }
+
+    p {
+        margin: 8px 0;
+    }
+
+    ol {
+        padding-left: 25px;
+        margin: 8px 0;
+    }
+
+    li {
+        padding: 4px 0;
+    }
+
+    .table-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    table {
+        width: 100%;
+        min-width: 0;
+        font-size: 11px;
+        table-layout: auto;
+    }
+
+    th, td {
+        padding: 8px 4px;
+        overflow-wrap: anywhere;
+        vertical-align: middle;
+    }
+}
+
     </style>
 </head>
 
